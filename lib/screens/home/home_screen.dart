@@ -1,3 +1,4 @@
+
 import 'package:firebase_auth/firebase_auth.dart';
 import 'package:flutter/material.dart';
 import 'package:cloud_firestore/cloud_firestore.dart';
@@ -5,6 +6,7 @@ import '../courses/courses_screen.dart';
 import '../schedule/schedule_screen.dart';
 import '../profile/profile_screen.dart';
 import '../grades/grades_screen.dart';
+import '../../services/books_screen.dart';
 import 'announcements_screen.dart';
 
 class HomeScreen extends StatelessWidget {
@@ -38,10 +40,15 @@ class HomeScreen extends StatelessWidget {
                   .doc(FirebaseAuth.instance.currentUser?.uid)
                   .snapshots(),
               builder: (context, snapshot) {
-                final name = snapshot.data?.data()?['name'] ?? 'Student';
+                final name =
+                    snapshot.data?.data()?['name'] ?? 'Student';
+
                 return Text(
                   'Welcome, $name',
-                  style: const TextStyle(fontSize: 26, fontWeight: FontWeight.bold),
+                  style: const TextStyle(
+                    fontSize: 26,
+                    fontWeight: FontWeight.bold,
+                  ),
                 );
               },
             ),
@@ -65,6 +72,18 @@ class HomeScreen extends StatelessWidget {
                     },
                   ),
                   _HomeCard(
+                    icon: Icons.library_books,
+                    title: 'Books Library',
+                    onTap: () {
+                      Navigator.push(
+                        context,
+                        MaterialPageRoute(
+                          builder: (context) => const BooksScreen(),
+                        ),
+                      );
+                    },
+                  ),
+                  _HomeCard(
                     icon: Icons.schedule,
                     title: 'Schedule',
                     onTap: () {
@@ -83,7 +102,8 @@ class HomeScreen extends StatelessWidget {
                       Navigator.push(
                         context,
                         MaterialPageRoute(
-                          builder: (context) => const AnnouncementsScreen(),
+                          builder: (context) =>
+                          const AnnouncementsScreen(),
                         ),
                       );
                     },
@@ -137,18 +157,27 @@ class _HomeCard extends StatelessWidget {
   Widget build(BuildContext context) {
     return Card(
       elevation: 4,
-      shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(16)),
+      shape: RoundedRectangleBorder(
+        borderRadius: BorderRadius.circular(16),
+      ),
       child: InkWell(
         borderRadius: BorderRadius.circular(16),
         onTap: onTap,
         child: Column(
           mainAxisAlignment: MainAxisAlignment.center,
           children: [
-            Icon(icon, size: 48, color: const Color(0xFFC9A04E)),
+            Icon(
+              icon,
+              size: 48,
+              color: const Color(0xFFC9A04E),
+            ),
             const SizedBox(height: 12),
             Text(
               title,
-              style: const TextStyle(fontSize: 16, fontWeight: FontWeight.bold),
+              style: const TextStyle(
+                fontSize: 16,
+                fontWeight: FontWeight.bold,
+              ),
             ),
           ],
         ),
