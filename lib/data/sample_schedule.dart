@@ -1,0 +1,17 @@
+const List<Map<String, dynamic>> sampleSchedule = [
+  {'day': 'Saturday', 'time': '12:00 PM - 2:00 PM', 'startHour': 12, 'name': 'Operating Systems', 'code': 'CSE233', 'type': 'LCT', 'doctor': 'Dr. Ali', 'room': 'G302'},
+  {'day': 'Saturday', 'time': '3:00 PM - 6:00 PM', 'startHour': 15, 'name': 'Design & Analysis of Algorithms', 'code': 'CSE112', 'type': 'TUT', 'doctor': 'Eng. Mohamed Eid', 'room': 'G101'},
+  {'day': 'Sunday', 'time': '8:00 AM - 9:00 AM', 'startHour': 8, 'name': 'Security of Information Systems', 'code': 'CSE241', 'type': 'TUT', 'doctor': 'Eng. AbdElAziz', 'room': 'G113'},
+  {'day': 'Sunday', 'time': '10:00 AM - 12:00 PM', 'startHour': 10, 'name': 'Security of Information Systems', 'code': 'CSE241', 'type': 'LCT', 'doctor': 'Dr. Aly', 'room': 'D113'},
+  {'day': 'Sunday', 'time': '12:00 PM - 2:00 PM', 'startHour': 12, 'name': 'Design & Analysis of Algorithms', 'code': 'CSE112', 'type': 'LCT', 'doctor': 'Dr. Emran', 'room': 'G302'},
+  {'day': 'Sunday', 'time': '2:00 PM - 4:00 PM', 'startHour': 14, 'name': 'Security of Information Systems', 'code': 'CSE241', 'type': 'LAB', 'doctor': 'Eng. AbdElAziz', 'room': 'E209'},
+  {'day': 'Sunday', 'time': '4:00 PM - 6:00 PM', 'startHour': 16, 'name': 'Critical Thinking', 'code': 'MAT117', 'type': 'LCT', 'doctor': 'Dr. Wael Hamdy', 'room': 'K302'},
+  {'day': 'Monday', 'time': '8:00 AM - 10:00 AM', 'startHour': 8, 'name': 'System Analysis & Design', 'code': 'CSE352', 'type': 'LCT', 'doctor': 'Dr. Emran', 'room': 'D113'},
+  {'day': 'Monday', 'time': '10:00 AM - 12:00 PM', 'startHour': 10, 'name': 'Advanced Software Engineering', 'code': 'CSE454', 'type': 'LCT', 'doctor': 'Dr. Wael Fawaz', 'room': 'D113'},
+  {'day': 'Monday', 'time': '12:00 PM - 2:00 PM', 'startHour': 12, 'name': 'Advanced Software Engineering', 'code': 'CSE454', 'type': 'LAB', 'doctor': 'Eng. Mohamed Eid', 'room': 'H102'},
+  {'day': 'Monday', 'time': '2:00 PM - 3:00 PM', 'startHour': 14, 'name': 'Advanced Software Engineering', 'code': 'CSE454', 'type': 'TUT', 'doctor': 'Eng. Mohamed Eid', 'room': 'G210'},
+  {'day': 'Wednesday', 'time': '9:00 AM - 10:00 AM', 'startHour': 9, 'name': 'System Analysis & Design', 'code': 'CSE352', 'type': 'TUT', 'doctor': 'Eng. AbdElAziz', 'room': 'G101'},
+  {'day': 'Wednesday', 'time': '10:00 AM - 12:00 PM', 'startHour': 10, 'name': 'System Analysis & Design', 'code': 'CSE352', 'type': 'LAB', 'doctor': 'Eng. AbdElAziz', 'room': 'E209'},
+  {'day': 'Wednesday', 'time': '12:00 PM - 1:00 PM', 'startHour': 12, 'name': 'Operating Systems', 'code': 'CSE233', 'type': 'TUT', 'doctor': 'Eng. AbdElAziz', 'room': 'G102'},
+  {'day': 'Wednesday', 'time': '3:00 PM - 5:00 PM', 'startHour': 15, 'name': 'Operating Systems', 'code': 'CSE233', 'type': 'LAB', 'doctor': 'Eng. AbdElAziz', 'room': 'E209'},
+];
